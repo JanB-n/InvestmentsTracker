@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="InvestmentsTracker/InvestmentsTracker.csproj" />
+  <Project Path="InvestmentsTrackerTests/InvestmentsTrackerTests.csproj" Id="f2a39cb2-c750-4b56-b498-014145f9833b" />
+</Solution>
